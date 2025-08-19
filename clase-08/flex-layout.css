@@ -1,0 +1,47 @@
+body{
+  margin: 0;
+  font-family: sans-serif;
+}
+/* clase para el layout */
+.flex-layout {
+  
+  
+  flex-wrap: wrap;
+  min-height: 100vh;
+}
+
+.header, footer {
+  flex-basis: 100%;
+  text-align: center;
+  padding: 20px;
+  background-color:lightgrey;
+}
+
+.main {
+  flex-grow: 1;
+  padding: 20px;
+  background-color:lightsalmon;  
+  
+}
+.sidebar {
+  flex-basis: 250px;
+  flex-shrink: 0;
+  padding: 20px;
+  background-color:black;
+  color: white;
+}
+
+/** * Media query para pantallas pequeñas */
+@media (max-width: 600px) {
+  .sidebar {
+    flex-basis: 100%;
+    width: 100%;
+    order: -1; /* Mueve la barra lateral al principio */
+  }
+  .main {
+    flex-basis: 100%;
+  }
+  .footer {
+    order: 4; /* Mueve el footer al final */
+  }
+}
